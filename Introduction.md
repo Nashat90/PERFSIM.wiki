@@ -18,3 +18,8 @@ Version 0.1 Features.
 ---Tubing ID
 ---Wellhead pressure.
 
+Download Software Free:
+Here -> https://drive.google.com/file/d/1sZJpqtXr1KxojqPOZcEwEFAfeHE9cpWm/view?usp=sharing
+
+Watch Video 
+Here ->https://youtu.be/iolg1DJXZfY
